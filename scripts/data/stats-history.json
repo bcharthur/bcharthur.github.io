@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-08-02",
-    "rootMe": {
-      "score": 3110,
-      "rank": 3494
-    },
-    "cyberLearning": {
-      "score": 6075,
-      "rank": 20
-    }
-  },
-  {
     "date": "2026-08-03",
     "rootMe": {
       "score": 3110,
@@ -1310,6 +1299,17 @@
   },
   {
     "date": "2026-11-29",
+    "rootMe": {
+      "score": 3110,
+      "rank": 3494
+    },
+    "cyberLearning": {
+      "score": 6250,
+      "rank": 20
+    }
+  },
+  {
+    "date": "2026-11-30",
     "rootMe": {
       "score": 3110,
       "rank": 3494
